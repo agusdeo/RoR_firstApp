@@ -65,6 +65,6 @@ class CarsController < ApplicationController
 
     # Only allow a list of trusted parameters through.
     def car_params
-      params.expect(car: [ :make, :model, :year ])
+      params.expect(car: [ :add, :car, :model, :year ])
     end
 end
